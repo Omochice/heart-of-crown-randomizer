@@ -30,14 +30,14 @@
     "textlint": "16.1.4",
     "turbo": "2.11.13"
   },
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=24.0.0"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.26.0",
       "onFail": "download"
     }
   }
