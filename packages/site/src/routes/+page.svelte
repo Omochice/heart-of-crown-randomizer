@@ -228,10 +228,6 @@
 
 <div class="page-container">
 	<header class="page-header">
-		<!--
-			A full reload rather than client-side navigation, because pin, exclude and constraint state lives in modules that outlive navigation.
-			The URL-mirroring effect would write that state straight back into the query.
-		-->
 		<a
 			class="page-title"
 			href={resolve("/")}
