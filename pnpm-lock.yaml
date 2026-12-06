@@ -230,6 +230,9 @@ importers:
       npm-run-all2:
         specifier: 'catalog:'
         version: 9.1.0
+      oxfmt:
+        specifier: 0.81.0
+        version: 0.81.0(svelte@5.60.0)
       sort-package-json:
         specifier: 'catalog:'
         version: 4.1.0
@@ -416,9 +419,6 @@ importers:
       npm-run-all2:
         specifier: 'catalog:'
         version: 9.1.0
-      oxfmt:
-        specifier: 0.81.0
-        version: 0.81.0(svelte@5.60.0)
       playwright:
         specifier: 1.65.2
         version: 1.65.2
