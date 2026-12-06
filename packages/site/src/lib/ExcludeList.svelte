@@ -88,8 +88,10 @@
 					aria-label="除外をすべて解除"
 					onclick={() => setExcludedCardIds(new Set())}
 				>
-					<X size={10} />
 					すべて解除
+					<span class="exclude-clear-all-icon">
+						<X size={10} />
+					</span>
 				</button>
 			{/if}
 		</div>
@@ -194,8 +196,8 @@
 	.exclude-clear-all-btn {
 		display: flex;
 		align-items: center;
-		justify-content: center;
-		gap: 4px;
+		justify-content: flex-end;
+		gap: 8px;
 		width: 100%;
 		padding: 8px 10px;
 		border: none;
@@ -204,6 +206,12 @@
 		font-size: 10px;
 		font-weight: 600;
 		cursor: pointer;
+	}
+
+	.exclude-clear-all-icon {
+		width: 18px;
+		display: flex;
+		justify-content: center;
 	}
 
 	.exclude-remove-btn {
