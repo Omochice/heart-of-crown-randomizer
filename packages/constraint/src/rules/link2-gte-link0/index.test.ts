@@ -170,10 +170,12 @@ describe("link2GteLink0", () => {
       const uniqueCard: CommonCard = {
         id: 99,
         type: "common" as const,
+        name: "unique",
         hasChild: true as const,
         cards: [
           {
             name: "sub",
+            cost: 3,
             mainType: ["action" as const],
             link: 0 as const,
             effect: "",

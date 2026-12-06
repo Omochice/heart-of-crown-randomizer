@@ -172,9 +172,9 @@ describe("Edge Cases - Large Arrays", () => {
 
     it("should shuffle 1000 element array within reasonable time", () => {
       const items = Array.from({ length: 1000 }, (_, i) => i);
-      const start = performance.now();
+      const start = Date.now();
       shuffle(items);
-      const duration = performance.now() - start;
+      const duration = Date.now() - start;
 
       // Should complete within 100ms (requirement 9.1)
       expect(duration).toBeLessThan(100);
@@ -190,9 +190,9 @@ describe("Edge Cases - Large Arrays", () => {
 
     it("should shuffle 10000 element array efficiently", () => {
       const items = Array.from({ length: 10000 }, (_, i) => i);
-      const start = performance.now();
+      const start = Date.now();
       const shuffled = shuffle(items, 42);
-      const duration = performance.now() - start;
+      const duration = Date.now() - start;
 
       expect(shuffled).toHaveLength(10000);
       // Should be O(n), roughly proportional to array size
@@ -252,7 +252,7 @@ describe("Edge Cases - Large Arrays", () => {
       // Use odd required items to avoid conflict with even exclusion
       const requiredItems = [101, 201, 301];
 
-      const start = performance.now();
+      const start = Date.now();
       const result = select(items, 100, {
         seed: 42,
         constraints: {
@@ -263,7 +263,7 @@ describe("Edge Cases - Large Arrays", () => {
           require: requiredItems,
         },
       });
-      const duration = performance.now() - start;
+      const duration = Date.now() - start;
 
       expect(result.length).toBeGreaterThan(0);
       // Should complete reasonably fast
@@ -275,9 +275,9 @@ describe("Edge Cases - Large Arrays", () => {
     it("should filter 1000 element array efficiently", () => {
       const items = Array.from({ length: 1000 }, (_, i) => i);
 
-      const start = performance.now();
+      const start = Date.now();
       const result = filter(items, (item) => item % 2 === 0);
-      const duration = performance.now() - start;
+      const duration = Date.now() - start;
 
       expect(result).toHaveLength(500);
       expect(duration).toBeLessThan(50);
@@ -290,9 +290,9 @@ describe("Edge Cases - Large Arrays", () => {
       }));
       const excludedIds = Array.from({ length: 500 }, (_, i) => i * 2); // Even IDs
 
-      const start = performance.now();
+      const start = Date.now();
       const result = filterByIds(items, excludedIds);
-      const duration = performance.now() - start;
+      const duration = Date.now() - start;
 
       expect(result).toHaveLength(500);
       expect(duration).toBeLessThan(100);

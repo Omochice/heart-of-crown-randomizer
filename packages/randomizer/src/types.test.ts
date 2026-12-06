@@ -8,7 +8,8 @@ describe("Identifiable type", () => {
   });
 
   it("should allow objects with id and additional properties", () => {
-    const item: Identifiable = { id: 42, name: "test", value: 100 };
+    const record = { id: 42, name: "test", value: 100 };
+    const item: Identifiable = record;
     expect(item.id).toBe(42);
   });
 
