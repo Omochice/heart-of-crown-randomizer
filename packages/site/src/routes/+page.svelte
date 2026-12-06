@@ -228,10 +228,18 @@
 
 <div class="page-container">
 	<header class="page-header">
-		<div class="page-title">
+		<!--
+			A full reload rather than client-side navigation, because pin, exclude and constraint state lives in modules that outlive navigation.
+			The URL-mirroring effect would write that state straight back into the query.
+		-->
+		<a
+			class="page-title"
+			href={resolve("/")}
+			data-sveltekit-reload
+		>
 			<span class="title-main">ハートオブクラウン</span>
 			<span class="title-accent">ランダマイザー</span>
-		</div>
+		</a>
 		<AppMenu
 			{selectedCardIds}
 			pinnedIds={getPinnedCardIds()}
@@ -375,6 +383,8 @@
 		display: flex;
 		align-items: baseline;
 		gap: 2px;
+		color: inherit;
+		text-decoration: none;
 	}
 
 	.title-main {
