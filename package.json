@@ -12,6 +12,7 @@
     "check:knip": "knip",
     "check:lint": "oxlint",
     "check:oxfmt": "oxfmt --check",
+    "check:package": "sort-package-json --check package.json \"packages/*/package.json\"",
     "check:turbo": "turbo run check",
     "clean": "turbo run clean",
     "dev": "turbo run dev --filter=@heart-of-crown-randomizer/site",
