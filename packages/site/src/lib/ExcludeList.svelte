@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { CommonCard } from "@heart-of-crown-randomizer/card/type";
 	import { Ban, ChevronDown, ChevronUp, X } from "lucide-svelte";
-	import { toggleExclude } from "#lib/stores/card-state.svelte.ts";
+	import { setExcludedCardIds, toggleExclude } from "#lib/stores/card-state.svelte.ts";
 	import { getCategoryLabels } from "#lib/utils/card-display.ts";
 
 	type Props = {
@@ -63,8 +63,10 @@
 					{#each categories as cat (cat.label)}
 						<span
 							class="exclude-category"
-							style:color={cat.color}>{cat.label}</span
+							style:color={cat.color}
 						>
+							{cat.label}
+						</span>
 					{/each}
 					<span class="exclude-card-name">{card.name}</span>
 					<span class="exclude-cost">{card.cost}</span>
@@ -78,6 +80,20 @@
 					</button>
 				</div>
 			{/each}
+			{#if cards.length > 1}
+				<div class="exclude-divider"></div>
+				<button
+					type="button"
+					class="exclude-clear-all-btn"
+					aria-label="除外をすべて解除"
+					onclick={() => setExcludedCardIds(new Set())}
+				>
+					すべて解除
+					<span class="exclude-clear-all-icon">
+						<X size={10} />
+					</span>
+				</button>
+			{/if}
 		</div>
 	{/if}
 </div>
@@ -175,6 +191,27 @@
 		font-size: 10px;
 		font-weight: 500;
 		color: var(--text-secondary);
+	}
+
+	.exclude-clear-all-btn {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		gap: 8px;
+		width: 100%;
+		padding: 8px 10px;
+		border: none;
+		background: none;
+		color: var(--accent-coral);
+		font-size: 10px;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.exclude-clear-all-icon {
+		width: 18px;
+		display: flex;
+		justify-content: center;
 	}
 
 	.exclude-remove-btn {

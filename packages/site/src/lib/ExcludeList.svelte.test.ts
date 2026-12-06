@@ -148,4 +148,41 @@ describe("ExcludeList Component", () => {
       expect(toggleExcludeSpy).toHaveBeenCalledWith(mockActionCard.id);
     });
   });
+
+  describe("Clear all button", () => {
+    it("should not be offered when only one card is excluded", () => {
+      render(ExcludeList, { props: { cards: [mockAttackCard] } });
+
+      expect(
+        screen.queryByRole("button", { name: "除外をすべて解除" }),
+      ).toBeNull();
+    });
+
+    it("should be offered when multiple cards are excluded", () => {
+      render(ExcludeList, {
+        props: { cards: [mockAttackCard, mockActionCard] },
+      });
+
+      expect(
+        screen.getByRole("button", { name: "除外をすべて解除" }),
+      ).toBeTruthy();
+    });
+
+    it("should empty the excluded set while leaving pins untouched", async () => {
+      cardState.setPinnedCardIds(new Set([99]));
+      cardState.setExcludedCardIds(
+        new Set([mockAttackCard.id, mockActionCard.id]),
+      );
+
+      render(ExcludeList, {
+        props: { cards: [mockAttackCard, mockActionCard] },
+      });
+      await fireEvent.click(
+        screen.getByRole("button", { name: "除外をすべて解除" }),
+      );
+
+      expect(cardState.getExcludedCardIds().size).toBe(0);
+      expect([...cardState.getPinnedCardIds()]).toEqual([99]);
+    });
+  });
 });
