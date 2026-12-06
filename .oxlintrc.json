@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/oxlint@1.96.0/configuration_schema.json",
+  "categories": {
+    "correctness": "error"
+  },
+  "rules": {
+    "eslint/curly": "error",
+    "eslint/default-param-last": "error",
+    "eslint/no-else-return": "error",
+    "eslint/no-param-reassign": "error",
+    "eslint/one-var": ["error", "never"],
+    "typescript/no-explicit-any": "error",
+    "typescript/no-inferrable-types": "error",
+    "typescript/prefer-as-const": "error",
+    "typescript/prefer-enum-initializers": "error",
+    "unicorn/prefer-number-properties": "error"
+  },
+  "overrides": [
+    {
+      "files": ["**/*.svelte"],
+      "rules": {
+        "eslint/no-unused-vars": "off"
+      }
+    }
+  ]
+}

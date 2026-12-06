@@ -26,7 +26,8 @@ jobs:
               - pnpm-lock.yaml
               - pnpm-workspace.yaml
               - turbo.json
-              - biome.json
+              - .oxlintrc.json
+              - .oxfmtrc.json
               - knip.json
               - ./**/package.json
               - ./**/tsconfig.json

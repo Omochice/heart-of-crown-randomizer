@@ -7,7 +7,7 @@
       matchStrings: [
         "version:\\s+(?<currentValue>\\d+\\.\\d+.\\d+)  # renovate: depName=(?<depName>\\S+)",
       ],
-      datasourceTemplate: "npm"
+      datasourceTemplate: "npm",
     },
     {
       customType: "jsonata",

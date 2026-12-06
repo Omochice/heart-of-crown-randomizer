@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/oxfmt@0.81.0/configuration_schema.json",
+  "printWidth": 80,
+  "sortImports": {
+    "newlinesBetween": false,
+    "internalPattern": ["#", "$app/"]
+  },
+  "svelte": true,
+  "ignorePatterns": [
+    "**/package.json",
+    "**/*.md",
+    "**/*.yaml",
+    "**/*.yml",
+    "**/*.toml"
+  ],
+  "overrides": [
+    {
+      "files": ["**/*.svelte", "**/*.html"],
+      "options": {
+        "useTabs": true,
+        "printWidth": 100,
+        "singleAttributePerLine": true
+      }
+    }
+  ]
+}
