@@ -49,7 +49,8 @@
 		parameters: {
 			docs: {
 				description: {
-					component: "Collapsible list displaying excluded cards with option to restore them.",
+					component:
+						"Collapsible list displaying excluded cards with options to restore them one by one or all at once.",
 				},
 			},
 		},
@@ -60,6 +61,13 @@
 	name="Default"
 	args={{
 		cards: sampleCards,
+	}}
+/>
+
+<Story
+	name="SingleCard"
+	args={{
+		cards: sampleCards.slice(0, 1),
 	}}
 />
 
