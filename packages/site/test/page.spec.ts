@@ -5,7 +5,7 @@ test.describe("Page URL reactivity", () => {
   test("should render page with heading", async ({ page }) => {
     await page.goto("/");
 
-    await expect(page.getByText("ハートオブクラウン")).toBeVisible();
+    await expect(page.getByText("Heart of Crown")).toBeVisible();
     await expect(page.getByText("ランダマイザー")).toBeVisible();
   });
 

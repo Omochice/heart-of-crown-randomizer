@@ -87,7 +87,7 @@ describe("+page.svelte title link", () => {
     const { getByRole } = render(PageComponent);
 
     const link = getByRole("link", {
-      name: /ハートオブクラウン\s*ランダマイザー/,
+      name: /Heart of Crown\s*ランダマイザー/,
     });
 
     expect(link.getAttribute("href")).toBe("/");

@@ -237,7 +237,7 @@
 			href={resolve("/")}
 			data-sveltekit-reload
 		>
-			<span class="title-main">ハートオブクラウン</span>
+			<span class="title-main">Heart of Crown</span>
 			<span class="title-accent">ランダマイザー</span>
 		</a>
 		<AppMenu
