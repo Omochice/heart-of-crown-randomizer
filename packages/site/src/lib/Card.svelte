@@ -85,15 +85,19 @@
 			{#each categoryLabels as cat (cat.label)}
 				<span
 					class="card-category"
-					style:color={cat.color}>{cat.label}</span
+					style:color={cat.color}
 				>
+					{cat.label}
+				</span>
 			{/each}
 		</span>
 
 		<span
 			class="card-name"
-			class:line-through={isExcluded}>{card.name}</span
+			class:line-through={isExcluded}
 		>
+			{card.name}
+		</span>
 
 		{#if subTypeLabel}
 			<span class="card-subtype">{subTypeLabel}</span>
