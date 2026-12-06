@@ -9,6 +9,7 @@
 		"build": "vite build",
 		"build-storybook": "storybook build",
 		"check": "npm-run-all2 check:*",
+		"check:oxfmt": "oxfmt --check \"**/*.svelte\"",
 		"check:svelte": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"dev": "vite dev",
 		"fmt": "npm-run-all2 fmt:*",
