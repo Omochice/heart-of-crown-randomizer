@@ -8,7 +8,7 @@
   "author": "",
   "scripts": {
     "build": "turbo run build",
-    "check": "npm-run-all2 --parallel --aggregate-output check:*",
+    "check": "npm-run-all2 --parallel --aggregate-output --continue-on-error check:*",
     "check:fmt": "oxfmt --check",
     "check:knip": "knip",
     "check:lint": "oxlint",
