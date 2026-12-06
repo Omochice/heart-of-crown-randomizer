@@ -80,6 +80,12 @@ describe("dedent (tagged template)", () => {
   });
 });
 
+const transformMeta = {
+  moduleType: "ts",
+  rawId: "test.ts",
+  attributes: {},
+} as const;
+
 describe("dedentPlugin", () => {
   test("returns a plugin with name 'dedent'", () => {
     const plugin = dedentPlugin();
@@ -98,7 +104,12 @@ describe("dedentPlugin", () => {
       world
     \`;`;
 
-    const result = transform?.call({} as never, code, "test.ts") as {
+    const result = transform?.call(
+      {} as never,
+      code,
+      "test.ts",
+      transformMeta,
+    ) as {
       code: string;
     } | null;
 
@@ -118,6 +129,7 @@ describe("dedentPlugin", () => {
       {} as never,
       'const s = "plain string";',
       "test.ts",
+      transformMeta,
     );
 
     expect(result).toBeNull();
@@ -137,7 +149,12 @@ const b = dedent\`
       second
     \`;`;
 
-    const result = transform?.call({} as never, code, "test.ts") as {
+    const result = transform?.call(
+      {} as never,
+      code,
+      "test.ts",
+      transformMeta,
+    ) as {
       code: string;
     } | null;
 
@@ -157,7 +174,12 @@ const b = dedent\`
       say "hello"
     \`;`;
 
-    const result = transform?.call({} as never, code, "test.ts") as {
+    const result = transform?.call(
+      {} as never,
+      code,
+      "test.ts",
+      transformMeta,
+    ) as {
       code: string;
     } | null;
 
