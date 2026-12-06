@@ -4,7 +4,7 @@
 >
 	import type { CommonCard } from "@heart-of-crown-randomizer/card/type";
 	import { Edition } from "@heart-of-crown-randomizer/card/type";
-	import { defineMeta } from "@storybook/addon-svelte-csf";
+	import { defineMeta } from "@storybook/sveltekit";
 	import ExcludeList from "./ExcludeList.svelte";
 
 	const sampleCards: CommonCard[] = [

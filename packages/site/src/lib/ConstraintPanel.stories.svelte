@@ -5,7 +5,7 @@
 	import type { CommonCard } from "@heart-of-crown-randomizer/card/type";
 	import { Edition } from "@heart-of-crown-randomizer/card/type";
 	import type { Constraint, SelectionContext } from "@heart-of-crown-randomizer/constraint";
-	import { defineMeta } from "@storybook/addon-svelte-csf";
+	import { defineMeta } from "@storybook/sveltekit";
 	import ConstraintPanel from "./ConstraintPanel.svelte";
 
 	const sampleCards: CommonCard[] = [
