@@ -80,3 +80,17 @@ describe("+page.svelte URL parameter card restoration", () => {
     });
   });
 });
+
+describe("+page.svelte title link", () => {
+  it("links the title to the bare root with a full reload so in-memory state does not repopulate the query", async () => {
+    await setPageUrl(new URL("http://localhost/?p=AAAQ&e=AAAASA"));
+    const { getByRole } = render(PageComponent);
+
+    const link = getByRole("link", {
+      name: /Heart of Crown\s*ランダマイザー/,
+    });
+
+    expect(link.getAttribute("href")).toBe("/");
+    expect(link.hasAttribute("data-sveltekit-reload")).toBe(true);
+  });
+});

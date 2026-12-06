@@ -43,7 +43,7 @@ export async function shareOrCopy(
   await navigator
     .share({
       url,
-      title: "ハートオブクラウンランダマイザー",
+      title: "Heart of Crownランダマイザー",
       text,
     })
     .catch(() => {

@@ -57,7 +57,7 @@ describe("shareOrCopy", () => {
 
     expect(shareMock).toHaveBeenCalledWith({
       url,
-      title: "ハートオブクラウンランダマイザー",
+      title: "Heart of Crownランダマイザー",
       text: expectedText,
     });
   });

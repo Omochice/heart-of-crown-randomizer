@@ -228,10 +228,14 @@
 
 <div class="page-container">
 	<header class="page-header">
-		<div class="page-title">
-			<span class="title-main">ハートオブクラウン</span>
+		<a
+			class="page-title"
+			href={resolve("/")}
+			data-sveltekit-reload
+		>
+			<span class="title-main">Heart of Crown</span>
 			<span class="title-accent">ランダマイザー</span>
-		</div>
+		</a>
 		<AppMenu
 			{selectedCardIds}
 			pinnedIds={getPinnedCardIds()}
@@ -375,6 +379,8 @@
 		display: flex;
 		align-items: baseline;
 		gap: 2px;
+		color: inherit;
+		text-decoration: none;
 	}
 
 	.title-main {
