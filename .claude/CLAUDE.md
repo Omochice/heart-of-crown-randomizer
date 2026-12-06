@@ -15,7 +15,8 @@ All commands are run from the repository root unless noted otherwise.
 pnpm build          # Build all packages (turbo, respects dependency order)
 pnpm test           # Run all test suites
 pnpm check          # Type-check + lint (all packages)
-pnpm fmt            # Format (oxfmt + biome + sort-package-json)
+pnpm check:lint     # Lint only
+pnpm fmt            # Format (oxlint --fix + oxfmt + sort-package-json)
 pnpm dev            # Start SvelteKit dev server (builds library dependencies first)
 ```
 
@@ -26,7 +27,6 @@ pnpm test                        # Run tests for this package
 pnpm vitest run src/foo.test.ts  # Run a single test file
 pnpm vitest run -t "test name"   # Run a single test by name
 pnpm check:type                  # Type-check only (tsgo for libraries, svelte-check for site)
-pnpm check:biome                 # Lint only
 ```
 
 ## Architecture
@@ -63,6 +63,6 @@ Project-wide context is maintained in `doc/steering/` (`product.md`, `tech.md`, 
 ## Code Style
 
 - TypeScript strict mode, no `any`.
-- Biome for formatting and linting.
+- oxfmt for formatting and oxlint for linting.
 - TypeScript modules and tests use kebab-case. Svelte component files use PascalCase. Types and interfaces use PascalCase.
 - Code and comments in English.
