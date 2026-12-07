@@ -45,7 +45,7 @@
 		"playwright": "1.65.2",
 		"sort-package-json": "catalog:",
 		"storybook": "11.0.2",
-		"svelte": "5.60.0",
+		"svelte": "5.60.2",
 		"svelte-check": "4.7.9",
 		"tailwindcss": "4.3.5",
 		"typescript": "6.0.3",
