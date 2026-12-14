@@ -27,7 +27,7 @@
 		"@heart-of-crown-randomizer/randomizer": "workspace:*"
 	},
 	"devDependencies": {
-		"@playwright/test": "1.65.2",
+		"@playwright/test": "1.66.0",
 		"@storybook/addon-docs": "11.0.4",
 		"@storybook/svelte": "11.0.4",
 		"@storybook/sveltekit": "11.0.4",
@@ -42,7 +42,7 @@
 		"jsdom": "31.1.0",
 		"lucide-svelte": "1.0.1",
 		"npm-run-all2": "catalog:",
-		"playwright": "1.65.2",
+		"playwright": "1.66.0",
 		"sort-package-json": "catalog:",
 		"storybook": "11.0.4",
 		"svelte": "5.60.2",
