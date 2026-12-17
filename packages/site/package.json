@@ -32,7 +32,7 @@
 		"@storybook/svelte": "11.0.5",
 		"@storybook/sveltekit": "11.0.5",
 		"@sveltejs/adapter-cloudflare": "8.0.4",
-		"@sveltejs/kit": "3.5.2",
+		"@sveltejs/kit": "3.5.3",
 		"@sveltejs/mcp": "0.1.31",
 		"@sveltejs/vite-plugin-svelte": "7.3.3",
 		"@tailwindcss/vite": "4.3.5",
