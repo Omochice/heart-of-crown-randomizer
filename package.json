@@ -32,7 +32,7 @@
     "oxlint": "1.98.0",
     "sort-package-json": "catalog:",
     "textlint": "16.1.4",
-    "turbo": "2.11.14"
+    "turbo": "2.11.15"
   },
   "packageManager": "pnpm@12.29.0",
   "engines": {
