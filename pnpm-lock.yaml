@@ -213,14 +213,14 @@ importers:
   .:
     devDependencies:
       '@knip/mcp':
-        specifier: 0.0.41
-        version: 0.0.41(supports-color@10.2.2)
+        specifier: 0.0.42
+        version: 0.0.42(supports-color@10.2.2)
       '@textlint-ja/textlint-rule-preset-ai-writing':
         specifier: 1.7.2
         version: 1.7.2
       knip:
-        specifier: 6.56.0
-        version: 6.56.0
+        specifier: 6.56.2
+        version: 6.56.2
       node:
         specifier: runtime:26.15.1
         version: runtime:26.15.1
@@ -1030,8 +1030,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@knip/mcp@0.0.41':
-    resolution: {integrity: sha512-3iBnOUCil4vlWaIecUfKIssuR+WbzhPDiYmO2Vz7e0RsDKW4oEn1M7rRYo6jPm+35DAs/BErSDp5WNp4hb0R4Q==}
+  '@knip/mcp@0.0.42':
+    resolution: {integrity: sha512-4FXfA6aMWmd0/49hHad1WdKw+Al1PVcpymnH5xTGy/5jtpIp853QXaRMnEVvYa0FZ4yLfAe1ORHU3t6VZiywcQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3375,8 +3375,8 @@ packages:
     resolution: {integrity: sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==}
     engines: {node: '>=6'}
 
-  knip@6.56.0:
-    resolution: {integrity: sha512-G4J4elDW07P/LHRQosNL2UZghTN+0sjYYaY0dg8e6+gbqhoddguY0oLv0gz4Eb3oUhX0cHTs2N51AInFqD0Ehg==}
+  knip@6.56.2:
+    resolution: {integrity: sha512-N20BDG8LLMj8x6KdNuEmzvXvYyJO/iEeCjNwcbt4SZ4Elx3ziWPrwqwtVpoXCssAi5sqdoM+8GD3FRZyPqLjJw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -4142,9 +4142,9 @@ packages:
     resolution: {integrity: sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==}
     engines: {node: '>=8'}
 
-  strip-json-comments@5.1.0:
-    resolution: {integrity: sha512-ErcwpJBYr8EfX/Br7JauOIGXoRE92w0hVtuS9j92UFgbATxA+WRSIZksSUDzEeItfWB/0QCEprTZT55RSINUHQ==}
-    engines: {node: '>=22'}
+  strip-json-comments@5.0.3:
+    resolution: {integrity: sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw==}
+    engines: {node: '>=14.16'}
 
   structured-source@4.0.0:
     resolution: {integrity: sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA==}
@@ -5054,10 +5054,10 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@knip/mcp@0.0.41(supports-color@10.2.2)':
+  '@knip/mcp@0.0.42(supports-color@10.2.2)':
     dependencies:
       '@modelcontextprotocol/sdk': 1.32.2(supports-color@10.2.2)(zod@4.6.7)
-      knip: 6.56.0
+      knip: 6.56.2
       zod: 4.6.7
     transitivePeerDependencies:
       - '@cfworker/json-schema'
@@ -6951,7 +6951,7 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  knip@6.56.0:
+  knip@6.56.2:
     dependencies:
       formatly: 0.12.3
       get-tsconfig: 4.14.7
@@ -6961,7 +6961,7 @@ snapshots:
       oxc-resolver: 11.25.0
       picomatch: 4.0.7
       smol-toml: 1.9.1
-      strip-json-comments: 5.1.0
+      strip-json-comments: 5.0.3
       unbash: 6.0.6
       yaml: 2.9.1
     transitivePeerDependencies:
@@ -7717,7 +7717,7 @@ snapshots:
 
   strip-json-comments@3.1.1: {}
 
-  strip-json-comments@5.1.0: {}
+  strip-json-comments@5.0.3: {}
 
   structured-source@4.0.0:
     dependencies:
