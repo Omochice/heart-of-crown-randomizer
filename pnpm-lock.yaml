@@ -213,14 +213,14 @@ importers:
   .:
     devDependencies:
       '@knip/mcp':
-        specifier: 0.0.43
-        version: 0.0.43(supports-color@10.2.2)
+        specifier: 0.0.44
+        version: 0.0.44(supports-color@10.2.2)
       '@textlint-ja/textlint-rule-preset-ai-writing':
         specifier: 1.7.2
         version: 1.7.2
       knip:
-        specifier: 6.57.0
-        version: 6.57.0
+        specifier: 6.58.0
+        version: 6.58.0
       node:
         specifier: runtime:26.15.1
         version: runtime:26.15.1
@@ -1030,8 +1030,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@knip/mcp@0.0.43':
-    resolution: {integrity: sha512-eaeVT49/Wu27W0brp6+PKIPvA82J17Pft9d8OlFX/DgrvBM7ZSBhfoo/7Lq/BB++0WQNfg9u9h0pN8t4qMmXWw==}
+  '@knip/mcp@0.0.44':
+    resolution: {integrity: sha512-PYuwURiZ0Wm1hFYIpaaJADJVwalKhpWJ4izaaT+a2CYva/hUOHdXxKTrzA/K4E3xuRO0XATskJW5kAlPjYNEYA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3107,8 +3107,8 @@ packages:
     resolution: {integrity: sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==}
     engines: {node: '>= 6'}
 
-  formatly@0.12.3:
-    resolution: {integrity: sha512-jGtjZLVw6OXvfwqxrxYBc+x+CxmOcMT/KjZagmkrYCQTEtQxJPablRqZPFSNq75drNsHsadjb1djIsE9KE705w==}
+  formatly@0.14.1:
+    resolution: {integrity: sha512-4JWAuOhSHsXsmi+GSDjXmCzefEdX7uW2VwIcbREqalZYeVeOSwoE+ZkTyWzXHQnFdUt6muOlcrrRhUCUYeaCXA==}
     engines: {node: ^20.12.0 || >=22}
     hasBin: true
 
@@ -3140,8 +3140,8 @@ packages:
     resolution: {integrity: sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==}
     engines: {node: '>= 0.4'}
 
-  get-tsconfig@4.14.7:
-    resolution: {integrity: sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==}
+  get-tsconfig@4.14.8:
+    resolution: {integrity: sha512-aqQA2jGYL4N1yJe7hVWK/XqClvOfnRf5xfUU/cvML3TSVv57LBHrpJmFjnH/6WjNYY8K94nwD51VdtpSmIAfLg==}
 
   get-tsconfig@5.0.0-beta.7:
     resolution: {integrity: sha512-GJFyXMzBJ0PsoY25fwFlo/M8emO5n0w5U6GO3bCFD/5mwuxxOwptAacGM4seBPEe3A7pATofYDbdjB/xNtXTFw==}
@@ -3374,8 +3374,8 @@ packages:
     resolution: {integrity: sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==}
     engines: {node: '>=6'}
 
-  knip@6.57.0:
-    resolution: {integrity: sha512-F/cqjUy10RKqdWN241Qx4CGNmifNr+Evk7NKp9fO8dLfTOjVqjfkpzZdzMdvkObHD+wtc1kvjP/HXCT6WLzXog==}
+  knip@6.58.0:
+    resolution: {integrity: sha512-8nsR2coSp3AS4uFclRFVX5DOAS3Fi9SFhPUj3ztW2M+xKzfVP7xXqx9drWlcOFj9hLACQt6rhVtmcjCiiGIHpg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3811,14 +3811,9 @@ packages:
     resolution: {integrity: sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==}
     engines: {node: '>=6'}
 
-  parse-standard-args@0.3.0:
-    resolution: {integrity: sha512-SH663jox6V7vxSZgroZJw9DgvSbcNHWOnjHjgvsPyj0/+OIbFraNJyDQbA+ATaAUIi0OGAmV27bIGUgcAEM41g==}
+  parse-standard-args@0.6.0:
+    resolution: {integrity: sha512-2fFKoQGwUKj78wdv8hIR3xGXVMqDW6hwdLts7rZXn5dcpmFu1VAYAqDYOYutcDyRR6EFhFWk51UpZJ1PiO6U/A==}
     engines: {node: '>=18.7.0'}
-    peerDependencies:
-      '@clack/prompts': '>=0.11'
-    peerDependenciesMeta:
-      '@clack/prompts':
-        optional: true
 
   parse5-parser-stream@8.1.1:
     resolution: {integrity: sha512-hMcVbbUJcQmP8rURWUdYrT1flRiBiBVjq/RYGguJpDUgIXSqdYKlE0CxthmdMWoSlBAuL5bUBa73g0pttSy7Hw==}
@@ -5053,14 +5048,13 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@knip/mcp@0.0.43(supports-color@10.2.2)':
+  '@knip/mcp@0.0.44(supports-color@10.2.2)':
     dependencies:
       '@modelcontextprotocol/sdk': 1.32.2(supports-color@10.2.2)(zod@4.6.7)
-      knip: 6.57.0
+      knip: 6.58.0
       zod: 4.6.7
     transitivePeerDependencies:
       - '@cfworker/json-schema'
-      - '@clack/prompts'
       - supports-color
 
   '@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1)':
@@ -6694,15 +6688,13 @@ snapshots:
       hasown: 2.0.4
       mime-types: 2.1.35
 
-  formatly@0.12.3:
+  formatly@0.14.1:
     dependencies:
       fd-package-json: 2.0.0
       package-manager-detector: 1.10.0
-      parse-standard-args: 0.3.0
+      parse-standard-args: 0.6.0
       tinyexec: 1.5.1
       zod: 4.6.7
-    transitivePeerDependencies:
-      - '@clack/prompts'
 
   formdata-node@4.4.1:
     dependencies:
@@ -6736,7 +6728,7 @@ snapshots:
       dunder-proto: 1.0.1
       es-object-atoms: 1.1.2
 
-  get-tsconfig@4.14.7:
+  get-tsconfig@4.14.8:
     dependencies:
       resolve-pkg-maps: 1.0.0
 
@@ -6950,10 +6942,10 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  knip@6.57.0:
+  knip@6.58.0:
     dependencies:
-      formatly: 0.12.3
-      get-tsconfig: 4.14.7
+      formatly: 0.14.1
+      get-tsconfig: 4.14.8
       globster: 1.0.2
       jiti: 2.7.0
       oxc-parser: 0.162.0
@@ -6963,8 +6955,6 @@ snapshots:
       strip-json-comments: 5.0.3
       unbash: 6.0.6
       yaml: 2.9.1
-    transitivePeerDependencies:
-      - '@clack/prompts'
 
   kuromojin@3.1.0: {}
 
@@ -7329,7 +7319,7 @@ snapshots:
     dependencies:
       callsites: 3.1.0
 
-  parse-standard-args@0.3.0:
+  parse-standard-args@0.6.0:
     dependencies:
       '@standard-schema/spec': 1.1.0
 
