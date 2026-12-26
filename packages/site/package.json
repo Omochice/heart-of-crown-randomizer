@@ -31,7 +31,7 @@
 		"@storybook/addon-docs": "11.1.0",
 		"@storybook/svelte": "11.1.0",
 		"@storybook/sveltekit": "11.1.0",
-		"@sveltejs/adapter-cloudflare": "8.0.4",
+		"@sveltejs/adapter-cloudflare": "10.1.0",
 		"@sveltejs/kit": "3.7.0",
 		"@sveltejs/mcp": "0.1.31",
 		"@sveltejs/vite-plugin-svelte": "7.4.0",
